@@ -2,7 +2,7 @@
 title: "Second CIRCE Meeting 2027 - Padova"
 description: "Annual scientific meeting of CIRCE"
 meeting-date: "2027-01-27"
-categories: [CIRCE]
+categories: [Annual meeting]
 format:
   html:
     page-layout: full

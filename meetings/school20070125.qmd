@@ -4,7 +4,7 @@ description: "The Foundations of Extreme Value Analysis and Beyond"
 resources:
   - ../assets/CIRCE2027_v2.pdf
 meeting-date: "2027-01-25"
-categories: [CIRCE]
+categories: [School]
 format:
   html:
     page-layout: full

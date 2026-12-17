@@ -2,6 +2,7 @@
 title: "Statistical Reflections"
 description: "Workshop in Venice on Extremes"
 meeting-date: "2026-04-09"
+categories: [External events]
 format:
   html:
     page-layout: full
