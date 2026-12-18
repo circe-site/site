@@ -27,6 +27,6 @@ Registration fees:
 - Students: free of charge
 
 To register, please fill in the [online form](https://apex.cca.unipd.it/pls/apex/f?p=308:2::::2:P_MERCHID,P_LANG:446,ITA).
-You will be asked to provide your personal information, billing details, and email address. Confirmation of registration will be sent to the email address provided. For non-students, registration will be complete upon successful payment of the fee.
+You will be asked to provide your personal information, billing details, and email address. Confirmation of registration will be sent to the email address provided. For non-students, registration will be complete upon successful payment of the fee, which has to be made through the link provided in the confirmation email.
 
 **Contact:** Send an email to <stefano.rizzelli@unipd.it> for inquiries.
