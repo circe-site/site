@@ -10,6 +10,7 @@ website:
   site-url: https://circe-site.github.io/site/
   description: "Website of CIRCE, the Community of Italian Researchers Connecting on Extreme Value Statistics"
   search: false
+  favicon: "images/circe_logo_cropped.jpg"
   navbar:
     logo: "images/circe_logo_final.jpg"
     title: false

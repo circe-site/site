@@ -19,9 +19,11 @@ format:
 
 School instructors: [Simone A. Padoan](https://www.unibocconi.it/en/faculty/simone-padoan), [Stefano Rizzelli](https://homes.stat.unipd.it/stefanorizzelli/en/home-2), [Carlo Gaetan](https://www.unive.it/data/people/5591383)
 
+The School is supported by: [Department of Statistical Sciences (Unipd)](https://www.stat.unipd.it/en/); [Department of Environmental Sciences, Informatics and Statistics (Unive)](https://www.unive.it/web/en/17927/home); [Bocconi University](https://www.unibocconi.it/en)
+
 <!-- More information coming soon. -->
 
-**Application**: those interested in taking part in the school are required to fill in the [application form](https://docs.google.com/forms/d/e/1FAIpQLSe3RRZ7Ev1vGsuQNd8t3TFSjwAzpQAdXTmRMnvu97WzND3TuQ/viewform?usp=dialog) by 30 October 2026. 
+**Application**: applications are now closed. <!-- those interested in taking part in the school are required to fill in the [application form](https://docs.google.com/forms/d/e/1FAIpQLSe3RRZ7Ev1vGsuQNd8t3TFSjwAzpQAdXTmRMnvu97WzND3TuQ/viewform?usp=dialog) by 30 October 2026. -->
 
 **Contact:** Send an email to <stefano.rizzelli@unipd.it> if you want to join.
 

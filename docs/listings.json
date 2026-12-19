@@ -1,5 +1,14 @@
 [
   {
+    "listing": "/seminars/index_seminars.html",
+    "items": [
+      "/seminars/cognot04122026.html",
+      "/seminars/ocello02102026.html",
+      "/seminars/zhang150526.html",
+      "/seminars/godin100426.html"
+    ]
+  },
+  {
     "listing": "/meetings/index.html",
     "items": [
       "/meetings/meeting20070127.html",
@@ -7,15 +16,6 @@
       "/meetings/sis200600622.html",
       "/meetings/venice_extremes.html",
       "/meetings/meeting20060126.html"
-    ]
-  },
-  {
-    "listing": "/seminars/index_seminars.html",
-    "items": [
-      "/seminars/cognot04122026.html",
-      "/seminars/ocello02102026.html",
-      "/seminars/zhang150526.html",
-      "/seminars/godin100426.html"
     ]
   }
 ]
